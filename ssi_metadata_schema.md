@@ -6,7 +6,7 @@ Actual fields found:
 
 |Entity|Field|Desc.|DataType|Example| 
 |----|----|----|----|----| 
-| ssi_id | | | | 
+|Sample | ssi_id  | | | 
 | | extraction_id | | | | 
 | | library_id | | | | 
 | | gisaid_id | | | | 
