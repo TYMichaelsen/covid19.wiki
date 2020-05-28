@@ -6,7 +6,7 @@ This file is converted by our code to match the nextstrain format by renaming so
 
 Actual fields found: 
 
-|Entity|Field (alt name in GUI) |Desc.|DataType|Example| 
+|Entity|Field (name in GUI) |Desc.|DataType|Example| 
 |----|----|----|----|----| 
 | Patient | ssi_id |str|`SSI-999`|
 |? | extraction_id | |str| `EXT-CJ012-6-A`| 
