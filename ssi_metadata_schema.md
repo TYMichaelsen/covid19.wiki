@@ -8,7 +8,7 @@ Actual fields found:
 
 |Entity|Field (name in GUI) |Desc.|DataType|Example| 
 |----|----|----|----|----| 
-| Patient | ssi_id |str|`SSI-999`|
+| Patient | ssi_id |  |str|`SSI-999`|
 |? | extraction_id | |str| `EXT-CJ012-6-A`| 
 |? | library_id | |str| `LIB-CJ024-34-A-1` | 
 |? | gisaid_id | | |`hCoV-19/DK/ALAB-SSI-113/2020` or `Fail` | 
@@ -69,25 +69,25 @@ Actual fields found:
 |DiseaseProgression| CPR_DateOfDeath | Date of Death in CPR system | Date| | 
 |PatientResidence| Parishcode | | | | 
 |PatientResidence| ParishName | |str.|Østervold,Kbhvn| 
-| | batchId Timestamp | | | | 
-| | CodR_Death30Days | | | | 
-| | CPR_Death30Days  | | | | 
-| | DateOfDeath_final |?|Date| `2020-04-08` | 
-| | Death60Days_final |?|str|`SAND` or `TRUE`| 
-| | Death30Days_final |?|str|`SAND` or `TRUE`| 
+| ?| batchId Timestamp |? | | | 
+| DiseaseProgression| CodR_Death30Days |?|str|`SAND` or `TRUE`| 
+|DiseaseProgression | CPR_Death30Days  |?|str|`SAND` or `TRUE`| 
+| DiseaseProgression| DateOfDeath_final |?|Date| `2020-04-08` | 
+| DiseaseProgression| Death60Days_final |?|str|`SAND` or `TRUE`| 
+| DiseaseProgression| Death30Days_final |?|str|`SAND` or `TRUE`| 
 |Patient| CitizenshipCode  | | | | 
 |Patient| CitizenshipText  | | | | 
 |PatientResidence| MunicipalityCode | | | | 
-| | EpiLPRFirstAdm | | | | 
-| | EpiLPRFirst_in  | | | | 
-| | EpiLPRFirst_out  | | | | 
-| | EpiLPRLastAdm | | | | 
-| | EpiLPRLast_in | | | | 
-| | EpiLPRLast_out | | | | 
-| | EpiLprICU_in | | | | 
-| | EpiLprICU_out | | | | 
-| | EpilprICT | | | | 
-| | EpilprICT_start  | | | | 
+|DiseaseProgression | EpiLPRFirstAdm | | | | 
+| DiseaseProgression| EpiLPRFirst_in  | | | | 
+|DiseaseProgression | EpiLPRFirst_out  | | | | 
+| DiseaseProgression| EpiLPRLastAdm | | | | 
+| DiseaseProgression| EpiLPRLast_in | | | | 
+|DiseaseProgression | EpiLPRLast_out | | | | 
+|DiseaseProgression | EpiLprICU_in | | | | 
+|DiseaseProgression | EpiLprICU_out | | | | 
+|DiseaseProgression | EpilprICT | | | | 
+|DiseaseProgression | EpilprICT_start  | | | | 
 | | RegAdmission | | | | 
 | | Reg_RegionCode | | | | 
 | | RegHospital | | | | 
