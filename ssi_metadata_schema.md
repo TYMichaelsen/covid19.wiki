@@ -95,10 +95,10 @@ Actual fields found:
 |Patient| COVID19_Status | |int|Infected(0),Recovered(1),Dead(2)| 
 |Patient| COVID19_EndDate  |Recovery/Death Date|Date| | 
 | | COVID19_rule | | | | 
-| | Pregnancy | | | | 
-| | Doctor | | | | 
-| | Nurse | | | | 
-| | HealthAssist | | | | 
+|Patient| Pregnancy | |boolean|1/0| 
+|Patient| Doctor | |boolean|1/0| 
+|Patient| Nurse | |boolean|1/0| 
+|Patient| HealthAssist | | | | 
 | | NewlyAdmDate | | | | 
 | | newlyAdm | | | | 
 | | LastDsc  | | | | 
