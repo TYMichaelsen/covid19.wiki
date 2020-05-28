@@ -6,24 +6,24 @@ This file is converted by our code to match the nextstrain format by renaming so
 
 Actual fields found: 
 
-|Entity|Field (name in GUI) |Desc.|DataType|Example| 
-|----|----|----|----|----| 
-| Patient | ssi_id |  |str|`SSI-999`|
-|? | extraction_id | |str| `EXT-CJ012-6-A`| 
-|? | library_id | |str| `LIB-CJ024-34-A-1` | 
-|? | gisaid_id | | |`hCoV-19/DK/ALAB-SSI-113/2020` or `Fail` | 
+|Entity|Field (name in GUI) |Desc.|DataType|Example|Comment|
+|----|----|----|----|----|----|
+| Patient | ssi_id | Identifier to SSI database |str|`SSI-999` or `HH-999`|
+|? | extraction_id | AAU identifier for extracted DNA |str| `EXT-CJ012-6-A`| 
+|? | library_id | AAU identifier for sequence library |str| `LIB-CJ024-34-A-1` | 
+|? | gisaid_id | GISAID ID |str|`hCoV-19/DK/ALAB-SSI-113/2020` or `Fail` | Not sure there should be fail here @TYM |
 |VirusSample| genome_qc |Quality Control|str| `HQ` or `MQ` or `genome-fail` | 
-| ? | curate_exclude | ?| |`Duplikat` or **null** | 
+| ? | curate_exclude | Quality Control| |`Duplikat` or **null** | Reasons to exclude genome |
 |VirusSample| SampleDate | | |`2020-03-09`| 
-|? | journal_reg |? |str | `CJ012` | 
-|? | journal_seq |? |str | `CJ024` | 
-|? | library_conc |? |float | `36.34` | 
-|? | sample_type | If it is all samples why do we need it? | str| `SAMPLE`| 
-|? | sequenced |If it is always yes, why do we need it? |str|`Yes`| 
-|? | qpcr_ct  | ?| str | `UDP0281`| 
-|? | barcode  | maybe part of the previous one | | | 
+|? | journal_reg |? |str | `CJ012` | Lab journal documenting sample registration |
+|? | journal_seq |? |str | `CJ024` | Lab journal documenting library preparation|
+|? | library_conc |? |float | `36.34` | Library concentration |
+|? | sample_type | If it is all samples why do we need it? | str| `SAMPLE`| Used to exclude control samples |
+|? | sequenced |If it is always yes, why do we need it? |str|`Yes`| Used to keep track of what is sequenced|
+|? | qpcr_ct  | ?| str | `UDP0281`| Should not be barcode check @MA |
+|? | barcode  | maybe part of the previous one | | | Should be the barcode used for the library | 
 |SequencingMethod| primer | |str|`V3.1`| 
-|SequencingMethod| library_method| |str| `aau_long` or `artic_long-tailed`| 
+|SequencingMethod| library_method| |str| `aau_long` or `artic_long-tailed`| @MA check should be the same for these|
 |? | EpiLBnr | | | `20201237` | 
 |Patient|Sex| |str|`F` or `M` | 
 |PatientResidence| ZipCodeCity | | | | 
@@ -119,7 +119,7 @@ Actual fields found:
 | | lat | | | | 
 | | n_count status | | | | 
 | | upload_date | | | | 
-| | lineage | | | | 
-| | lineages_version  | | | | 
+| | lineage | | | | Current clade assignment based on pangolin |
+| | lineages_version  | | | | Version of the clade naming|
 
 **Examples above are taken from different rows to preserve anonymity**
