@@ -31,7 +31,7 @@ Actual fields found:
 | | Applicant | | | | 
 | | SymptomsStartDate | | | | 
 | | Symptoms | | | | 
-| | Travel | | | | 
+|EpidemInvestigation|Travel|Has a recent history of travel|str|`Y` or `N`| 
 | | CountryOfTravel | | | | 
 | | PlaceOfInfection_EN | | | | 
 | | PlaceOfInfection_DA | | | | 
