@@ -35,46 +35,46 @@ Actual fields found:
 |DiseaseProgression| SymptomsStartDate | |Date|`2020-03-06` | 
 |DiseaseProgression| Symptoms | |str|`Feber,Hoste,Dyspnoe,Andet`| 
 |EpidemInvestigation|Travel|Has a recent history of travel|str|`Y` or `N`| 
-|EpidemInvestigation| CountryOfTravel | | | | 
-|EpidemInvestigation| PlaceOfInfection_EN | | | | 
-|EpidemInvestigation| PlaceOfInfection_DA | | | | 
-|EpidemInvestigation| ContactWithCase  | | | | 
+|EpidemInvestigation| CountryOfTravel || |`Italy`| 
+|EpidemInvestigation| PlaceOfInfection_EN | | |`Italy`| 
+|EpidemInvestigation| PlaceOfInfection_DA | | |`Italien`| 
+|EpidemInvestigation| ContactWithCase | Had contact with a known other case|str| `Y` (16 lines)| 
 |Patient| Occupation||str |`Sygeplejerske`| 
-| | LastUpdateEpiMiBa | | | | 
-| | SampleAge | | | | 
-| | SampleAgeGrp | | | | 
-| | ReportAge | | | | 
-| | ReportAgeGrp | | | | 
-| | EpilprResp_start | | | | 
-| | EpilprResp | | | | 
-| | EpilprVent_start | | | | 
-| | EpilprVent | | | | 
-| | EpilprECMO_start | | | | 
-| | EpilprECMO | | | | 
-| | EpilprHeart | | | | 
-| | EpilprHeart_start | | | | 
+|? | LastUpdateEpiMiBa |? | | | 
+|Patient| SampleAge | |int|42| 
+|Patient| SampleAgeGrp | |str|40-49| 
+|Patient| ReportAge | |int|42| 
+|Patient| ReportAgeGrp | |str|40-49| 
+|DiseaseProgression| EpilprResp_start | Required Respiratory Assistance (?) |BOOL|FALSE/TRUE| 
+|DiseaseProgression| EpilprResp | On Respiratory Assistance (?) |BOOL|FALSE/TRUE| 
+|DiseaseProgression| EpilprVent_start | Required ventilation (?) |BOOL|FALSE/TRUE|
+|DiseaseProgression| EpilprVent | On ventilator (?)|BOOL|FALSE/TRUE| 
+|DiseaseProgression| EpilprECMO_start | Req. Heart-Lung Machine (?)|BOOL|FALSE/TRUE| 
+|DiseaseProgression| EpilprECMO| On Heart-Lung Machine (?)|BOOL|FALSE/TRUE| 
+|DiseaseProgression| EpilprHeart| ?|BOOL|FALSE/TRUE| 
+|DiseaseProgression| EpilprHeart_start| ?|BOOL|FALSE/TRUE| 
 |PatientMedicalHistory | Diabet |Is this history? |str|FALSE/FALSK/SAND/TRUE| 
 |PatientMedicalHistory | Neuro |Is this history? |str|FALSE/FALSK/SAND/TRUE| 
-|PatientMedicalHistory | Cancer |Is this history? |str|FALSE/FALSK/SAND/TRUE| 
-| | Adipos | | | | 
-| | Nyre | | | | 
-| | Haem_c | | | | 
-| | Card_dis | | | | 
-| | Resp_dis | | | | 
-| | Immu_dis | | | | 
-| | Other_risk | | | | 
-| | CodR_DateOfDeath | | | | 
-| | CodR_Death60Days | | | | 
-| | CPR_Death60Days  | | | | 
-| | CPR_DateOfDeath | | | | 
+|PatientMedicalHistory | Cancer |Is this history?|str|FALSE/FALSK/SAND/TRUE| 
+| | Adipos |?| | | 
+| | Nyre |?| | | 
+| | Haem_c |?| | | 
+| | Card_dis |?| | | 
+| | Resp_dis |?| | | 
+| | Immu_dis |?| | | 
+| | Other_risk |?| | | 
+| | CodR_DateOfDeath | ? |Date| `2020-04-08` | 
+| | CodR_Death60Days | ? |str|`SAND` or `TRUE`| 
+| | CPR_Death60Days  | ? |str|`SAND` or `TRUE`| 
+|DiseaseProgression| CPR_DateOfDeath | Date of Death in CPR system | Date| | 
 |PatientResidence| Parishcode | | | | 
 |PatientResidence| ParishName | |str.|Østervold,Kbhvn| 
 | | batchId Timestamp | | | | 
 | | CodR_Death30Days | | | | 
 | | CPR_Death30Days  | | | | 
-| | DateOfDeath_final | | | | 
-| | Death60Days_final | | | | 
-| | Death30Days_final | | | | 
+| | DateOfDeath_final |?|Date| `2020-04-08` | 
+| | Death60Days_final |?|str|`SAND` or `TRUE`| 
+| | Death30Days_final |?|str|`SAND` or `TRUE`| 
 |Patient| CitizenshipCode  | | | | 
 |Patient| CitizenshipText  | | | | 
 |PatientResidence| MunicipalityCode | | | | 
