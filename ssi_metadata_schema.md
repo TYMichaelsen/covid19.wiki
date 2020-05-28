@@ -6,10 +6,10 @@ Actual fields found:
 
 |Entity|Field|Desc.|DataType|Example| 
 |----|----|----|----|----| 
-| Patient | ssi_id | |SSI-999|
-|? | extraction_id | | | EXT-CJ012-6-A| 
-|? | library_id | | | LIB-CJ024-34-A-1 | 
-|? | gisaid_id | | |`hCoV-19/DK/ALAB-SSI-113/2020` or Fail | 
+| Patient | ssi_id | |`SSI-999`|
+|? | extraction_id | | | `EXT-CJ012-6-A`| 
+|? | library_id | | | `LIB-CJ024-34-A-1` | 
+|? | gisaid_id | | |`hCoV-19/DK/ALAB-SSI-113/2020` or `Fail` | 
 | | genome_qc | | | | 
 | | curate_exclude | | | | 
 | | SampleDate | | | | 
