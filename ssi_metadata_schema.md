@@ -30,16 +30,16 @@ Actual fields found:
 |PatientResidence| NUTS3Text | Danish Stat. Region|str | `Østsjælland` | 
 |PatientResidence| NUTS3Code | Danish Stat. Region |str |  `DK021`| 
 |PatientResidence| Region (Admin Division) |Danish Health Region |str | `Sjælland` | 
-| | KMA | | | | 
-| | Applicant | | | | 
-| | SymptomsStartDate | | | | 
-| | Symptoms | | | | 
+|? | KMA |?|int |1380| 
+|? | Applicant |?|str|122.1516368| 
+|DiseaseProgression| SymptomsStartDate | |Date|`2020-03-06` | 
+|DiseaseProgression| Symptoms | |str|`Feber,Hoste,Dyspnoe,Andet`| 
 |EpidemInvestigation|Travel|Has a recent history of travel|str|`Y` or `N`| 
 |EpidemInvestigation| CountryOfTravel | | | | 
 |EpidemInvestigation| PlaceOfInfection_EN | | | | 
 |EpidemInvestigation| PlaceOfInfection_DA | | | | 
 |EpidemInvestigation| ContactWithCase  | | | | 
-|Patient| Occupation | | | | 
+|Patient| Occupation||str |`Sygeplejerske`| 
 | | LastUpdateEpiMiBa | | | | 
 | | SampleAge | | | | 
 | | SampleAgeGrp | | | | 
