@@ -1,1 +1,104 @@
-Source: [ssi](https://miba.ssi.dk/-/media/arkiv/subsites/miba-og-haiba/dokument/dokumentation-af-covid-19-data.pdf?la=en)
+## The SSI metadata file (metadata.tsv)
+
+Description of Meta Data at the Source: [ssi](https://miba.ssi.dk/-/media/arkiv/subsites/miba-og-haiba/dokument/dokumentation-af-covid-19-data.pdf?la=en)
+
+Actual fields found: 
+
+ * ssi_id
+ * extraction_id
+ * library_id
+ * gisaid_id
+ * genome_qc
+ * curate_exclude
+ * SampleDate
+ * journal_reg
+ * journal_seq
+ * library_conc
+ * sample_type
+ * sequenced
+ * qpcr_ct barcode primer
+ * library_method
+ * EpiLBnr Sex
+ * ZipCodeCity
+ * NUTS3Text
+ * NUTS3Code
+ * Region
+ * KMA
+ * Applicant
+ * SymptomsStartDate
+ * Symptoms
+ * Travel
+ * CountryOfTravel
+ * PlaceOfInfection_EN
+ * PlaceOfInfection_DA
+ * ContactWithCase Occupation
+ * LastUpdateEpiMiBa
+ * SampleAge
+ * SampleAgeGrp
+ * ReportAge
+ * ReportAgeGrp
+ * EpilprResp_start
+ * EpilprResp
+ * EpilprVent_start
+ * EpilprVent
+ * EpilprECMO_start
+ * EpilprECMO
+ * EpilprHeart
+ * EpilprHeart_start
+ * Diabet
+ * Neuro
+ * Cancer
+ * Adipos
+ * Nyre
+ * Haem_c
+ * Card_dis
+ * Resp_dis
+ * Immu_dis
+ * Other_risk
+ * CodR_DateOfDeath
+ * CodR_Death60Days
+ * CPR_Death60Days CPR_DateOfDeath Parishcode
+ * ParishName
+ * batchId Timestamp
+ * CodR_Death30Days
+ * CPR_Death30Days DateOfDeath_final
+ * Death60Days_final
+ * Death30Days_final
+ * CitizenshipCode CitizenshipText MunicipalityCode
+ * EpiLPRFirstAdm
+ * EpiLPRFirst_in EpiLPRFirst_out EpiLPRLastAdm
+ * EpiLPRLast_in
+ * EpiLPRLast_out
+ * EpiLprICU_in
+ * EpiLprICU_out
+ * EpilprICT
+ * EpilprICT_start RegAdmission
+ * Reg_RegionCode
+ * RegHospital
+ * RegDepartment
+ * RegICU
+ * Speciality
+ * RegReport_time
+ * COVID19_Status
+ * COVID19_EndDate COVID19_rule
+ * Pregnancy
+ * Doctor
+ * Nurse
+ * HealthAssist
+ * NewlyAdmDate
+ * newlyAdm
+ * LastDsc LastAdm FirstDsc
+ * FirstAdm
+ * RegLast_out
+ * RegLast_in
+ * RegFirst_out
+ * RegFirst_in
+ * RegRespICU
+ * region_eng
+ * muncipal
+ * long
+ * lat
+ * n_count status
+ * upload_date
+ * lineage
+ * lineages_version
