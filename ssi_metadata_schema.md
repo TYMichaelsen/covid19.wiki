@@ -22,8 +22,9 @@ Actual fields found:
 | | barcode  | | | | 
 | | primer | | | | 
 | | library_method | | | | 
-| | EpiLBnr Sex | | | | 
-| | ZipCodeCity | | | | 
+| | EpiLBnr | | | | 
+|Patient|Sex| |str|`F` or `M` | 
+|PatientResidence| ZipCodeCity | | | | 
 | | NUTS3Text | | | | 
 | | NUTS3Code | | | | 
 | | Region | | | | 
