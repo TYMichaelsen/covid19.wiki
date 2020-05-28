@@ -9,9 +9,9 @@ Actual fields found:
 |Entity|Field (name in GUI) |Desc.|DataType|Example|Comment|
 |----|----|----|----|----|----|
 | Patient | ssi_id | Identifier to SSI database |str|`SSI-999` or `HH-999`|
-|? | extraction_id | AAU identifier for extracted DNA |str| `EXT-CJ012-6-A`| 
-|? | library_id | AAU identifier for sequence library |str| `LIB-CJ024-34-A-1` | 
-|? | gisaid_id | GISAID ID |str|`hCoV-19/DK/ALAB-SSI-113/2020` or `Fail` | Not sure there should be fail here @TYM |
+|VirusSample | extraction_id | AAU identifier for extracted DNA |str| `EXT-CJ012-6-A`| 
+|VirusSample | library_id | AAU identifier for sequence library |str| `LIB-CJ024-34-A-1` | 
+|VirusSample | gisaid_id | GISAID ID |str|`hCoV-19/DK/ALAB-SSI-113/2020` or `Fail` | Not sure there should be fail here @TYM |
 |VirusSample| genome_qc |Quality Control|str| `HQ` or `MQ` or `genome-fail` | 
 | ? | curate_exclude | Quality Control| |`Duplikat` or **null** | Reasons to exclude genome |
 |VirusSample| SampleDate | | |`2020-03-09`| 
@@ -88,12 +88,12 @@ Actual fields found:
 |DiseaseProgression | EpiLprICU_out | | | | 
 |DiseaseProgression | EpilprICT | | | | 
 |DiseaseProgression | EpilprICT_start  | | | | 
-| | RegAdmission | | | | 
-| | Reg_RegionCode | | | | 
-| | RegHospital | | | | 
-| | RegDepartment | | | | 
-| | RegICU | | | | 
-| | Speciality | | | | 
+|DiseaseProgression | RegAdmission | | | | 
+|DiseaseProgression | Reg_RegionCode | | | | 
+|DiseaseProgression | RegHospital | Where diagnosed? Hospitalized?| | | 
+|DiseaseProgression | RegDepartment | Where hospitalized?| | | 
+|DiseaseProgression | RegICU |  | | | 
+|DiseaseProgression | Speciality | ? | | | 
 | | RegReport_time | | | | 
 |Patient| COVID19_Status | |int|Infected(0),Recovered(1),Dead(2)| 
 |Patient| COVID19_EndDate  |Recovery/Death Date|Date| | 
@@ -113,10 +113,10 @@ Actual fields found:
 | | RegFirst_out | | | | 
 | | RegFirst_in | | | | 
 | | RegRespICU | | | | 
-| | region_eng | | | | 
-| | muncipal | | | | 
-| | long | | | | 
-| | lat | | | | 
+|?| region_eng |Is this the patient region or the health system region? | | | 
+|PatientResidence| muncipal | | | | 
+| | long | of what?| | | 
+| | lat | of what?| | | 
 | | n_count status | | | | 
 | | upload_date | | | | 
 | | lineage | | | | Current clade assignment based on pangolin |
