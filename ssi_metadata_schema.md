@@ -13,16 +13,16 @@ Actual fields found:
 |VirusSample| genome_qc |Quality Control|str| `HQ` or `MQ` or `genome-fail` | 
 | ? | curate_exclude | ?| |`Duplikat` or **null** | 
 |VirusSample| SampleDate | | |`2020-03-09`| 
-|? | journal_reg |? | | `CJ012` | 
-|? | journal_seq |? | | `CJ024` | 
-|? | library_conc |? | | `36.34` | 
-| | sample_type | If it is all samples why do we need it? |  | `SAMPLE`| 
-| | sequenced | | | | 
-| | qpcr_ct  | | | | 
-| | barcode  | | | | 
-| | primer | | | | 
-| | library_method | | | | 
-| | EpiLBnr | | | | 
+|? | journal_reg |? |str | `CJ012` | 
+|? | journal_seq |? |str | `CJ024` | 
+|? | library_conc |? |float | `36.34` | 
+|? | sample_type | If it is all samples why do we need it? | str| `SAMPLE`| 
+|? | sequenced |If it is always yes, why do we need it? |str|`Yes`| 
+|? | qpcr_ct  | ?| str | `UDP0281`| 
+|? | barcode  | maybe part of the previous one | | | 
+|SequencingMethod| primer | |str|`V3.1`| 
+|SequencingMethod| library_method| |str| `aau_long` or `artic_long-tailed`| 
+|? | EpiLBnr | | | `20201237` | 
 |Patient|Sex| |str|`F` or `M` | 
 |PatientResidence| ZipCodeCity | | | | 
 |PatientResidence| NUTS3Text | Danish Region|str | | 
@@ -119,3 +119,5 @@ Actual fields found:
 | | upload_date | | | | 
 | | lineage | | | | 
 | | lineages_version  | | | | 
+
+**Examples above are taken from different rows to preserve anonymity**
