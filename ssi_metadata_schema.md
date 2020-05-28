@@ -50,9 +50,9 @@ Actual fields found:
 | | EpilprECMO | | | | 
 | | EpilprHeart | | | | 
 | | EpilprHeart_start | | | | 
-| | Diabet | | | | 
-| | Neuro | | | | 
-| | Cancer | | | | 
+|PatientMedicalHistory | Diabet |Is this history? |str|FALSE/FALSK/SAND/TRUE| 
+|PatientMedicalHistory | Neuro |Is this history? |str|FALSE/FALSK/SAND/TRUE| 
+|PatientMedicalHistory | Cancer |Is this history? |str|FALSE/FALSK/SAND/TRUE| 
 | | Adipos | | | | 
 | | Nyre | | | | 
 | | Haem_c | | | | 
@@ -64,8 +64,8 @@ Actual fields found:
 | | CodR_Death60Days | | | | 
 | | CPR_Death60Days  | | | | 
 | | CPR_DateOfDeath | | | | 
-| | Parishcode | | | | 
-| | ParishName | | | | 
+|PatientResidence| Parishcode | | | | 
+|PatientResidence| ParishName | |str.|Østervold,Kbhvn| 
 | | batchId Timestamp | | | | 
 | | CodR_Death30Days | | | | 
 | | CPR_Death30Days  | | | | 
