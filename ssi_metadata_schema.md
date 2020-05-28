@@ -92,8 +92,8 @@ Actual fields found:
 | | RegICU | | | | 
 | | Speciality | | | | 
 | | RegReport_time | | | | 
-| | COVID19_Status | | | | 
-| | COVID19_EndDate  | | | | 
+|Patient| COVID19_Status | |int|Infected(0),Recovered(1),Dead(2)| 
+|Patient| COVID19_EndDate  |Recovery/Death Date|Date| | 
 | | COVID19_rule | | | | 
 | | Pregnancy | | | | 
 | | Doctor | | | | 
