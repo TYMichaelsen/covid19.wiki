@@ -11,12 +11,12 @@ Actual fields found:
 |? | library_id | |str| `LIB-CJ024-34-A-1` | 
 |? | gisaid_id | | |`hCoV-19/DK/ALAB-SSI-113/2020` or `Fail` | 
 |VirusSample| genome_qc |Quality Control|str| `HQ` or `MQ` or `genome-fail` | 
-| | curate_exclude | | | | 
-| | SampleDate | | | | 
-| | journal_reg | | | | 
-| | journal_seq | | | | 
-| | library_conc | | | | 
-| | sample_type | | | | 
+| ? | curate_exclude | ?| |`Duplikat` or **null** | 
+|VirusSample| SampleDate | | |`2020-03-09`| 
+|? | journal_reg |? | | `CJ012` | 
+|? | journal_seq |? | | `CJ024` | 
+|? | library_conc |? | | `36.34` | 
+| | sample_type | If it is all samples why do we need it? |  | `SAMPLE`| 
 | | sequenced | | | | 
 | | qpcr_ct  | | | | 
 | | barcode  | | | | 
@@ -118,4 +118,4 @@ Actual fields found:
 | | n_count status | | | | 
 | | upload_date | | | | 
 | | lineage | | | | 
-| | lineages_version
+| | lineages_version  | | | | 
