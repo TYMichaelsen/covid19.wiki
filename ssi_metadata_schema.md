@@ -2,9 +2,11 @@
 
 Description of Meta Data at the Source: [ssi](https://miba.ssi.dk/-/media/arkiv/subsites/miba-og-haiba/dokument/dokumentation-af-covid-19-data.pdf?la=en)
 
+This file is converted by our code to match the nextstrain format by renaming some of the fields. 
+
 Actual fields found: 
 
-|Entity|Field|Desc.|DataType|Example| 
+|Entity|Field (alt name in GUI) |Desc.|DataType|Example| 
 |----|----|----|----|----| 
 | Patient | ssi_id |str|`SSI-999`|
 |? | extraction_id | |str| `EXT-CJ012-6-A`| 
@@ -25,9 +27,9 @@ Actual fields found:
 |? | EpiLBnr | | | `20201237` | 
 |Patient|Sex| |str|`F` or `M` | 
 |PatientResidence| ZipCodeCity | | | | 
-|PatientResidence| NUTS3Text | Danish Region|str | | 
-|PatientResidence| NUTS3Code | Danish Region |str | | 
-|PatientResidence| Region |World Region |str |Europe | 
+|PatientResidence| NUTS3Text | Danish Stat. Region|str | `Østsjælland` | 
+|PatientResidence| NUTS3Code | Danish Stat. Region |str |  `DK021`| 
+|PatientResidence| Region (Admin Division) |Danish Health Region |str | `Sjælland` | 
 | | KMA | | | | 
 | | Applicant | | | | 
 | | SymptomsStartDate | | | | 
