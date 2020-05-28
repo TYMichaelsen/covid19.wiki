@@ -25,19 +25,19 @@ Actual fields found:
 | | EpiLBnr | | | | 
 |Patient|Sex| |str|`F` or `M` | 
 |PatientResidence| ZipCodeCity | | | | 
-| | NUTS3Text | | | | 
-| | NUTS3Code | | | | 
-| | Region | | | | 
+|PatientResidence| NUTS3Text | Danish Region|str | | 
+|PatientResidence| NUTS3Code | Danish Region |str | | 
+|PatientResidence| Region |World Region |str |Europe | 
 | | KMA | | | | 
 | | Applicant | | | | 
 | | SymptomsStartDate | | | | 
 | | Symptoms | | | | 
 |EpidemInvestigation|Travel|Has a recent history of travel|str|`Y` or `N`| 
-| | CountryOfTravel | | | | 
-| | PlaceOfInfection_EN | | | | 
-| | PlaceOfInfection_DA | | | | 
-| | ContactWithCase  | | | | 
-| | Occupation | | | | 
+|EpidemInvestigation| CountryOfTravel | | | | 
+|EpidemInvestigation| PlaceOfInfection_EN | | | | 
+|EpidemInvestigation| PlaceOfInfection_DA | | | | 
+|EpidemInvestigation| ContactWithCase  | | | | 
+|Patient| Occupation | | | | 
 | | LastUpdateEpiMiBa | | | | 
 | | SampleAge | | | | 
 | | SampleAgeGrp | | | | 
@@ -73,9 +73,9 @@ Actual fields found:
 | | DateOfDeath_final | | | | 
 | | Death60Days_final | | | | 
 | | Death30Days_final | | | | 
-| | CitizenshipCode  | | | | 
-| | CitizenshipText  | | | | 
-| | MunicipalityCode | | | | 
+|Patient| CitizenshipCode  | | | | 
+|Patient| CitizenshipText  | | | | 
+|PatientResidence| MunicipalityCode | | | | 
 | | EpiLPRFirstAdm | | | | 
 | | EpiLPRFirst_in  | | | | 
 | | EpiLPRFirst_out  | | | | 
