@@ -3,6 +3,7 @@
 ## Data Representations
 
 ### Datawarehouse (Pentaho)
+* TBD - being built in a singularity container named pentaho.sif using pentaho.def
 
 ### Knowledge Graph (Neo4J)
 
