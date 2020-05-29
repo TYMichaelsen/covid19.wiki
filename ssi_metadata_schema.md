@@ -56,13 +56,13 @@ Actual fields found:
 |PatientMedicalHistory | Diabet |Is this history? |str|FALSE/FALSK/SAND/TRUE| 
 |PatientMedicalHistory | Neuro |Is this history? |str|FALSE/FALSK/SAND/TRUE| 
 |PatientMedicalHistory | Cancer |Is this history?|str|FALSE/FALSK/SAND/TRUE| 
-| | Adipos |?| | | 
-| | Nyre |?| | | 
-| | Haem_c |?| | | 
-| | Card_dis |?| | | 
-| | Resp_dis |?| | | 
-| | Immu_dis |?| | | 
-| | Other_risk |?| | | 
+|PatientMedicalHistory | Adipos | Obesity |str | | 
+|PatientMedicalHistory | Nyre | Prexisting Kidney disease| | | 
+|PatientMedicalHistory | Haem_c | Prexisting Hematological disease| | | 
+|PatientMedicalHistory | Card_dis | Prexisting Cardiological disease| | | 
+|PatientMedicalHistory | Resp_dis | Prexisting Respiratory disease| | | 
+|PatientMedicalHistory | Immu_dis | Prexisting Immunological disease| | | 
+|PatientMedicalHistory | Other_risk | Prexisting other risk factors | | | 
 | | CodR_DateOfDeath | ? |Date| `2020-04-08` | 
 | | CodR_Death60Days | ? |str|`SAND` or `TRUE`| 
 | | CPR_Death60Days  | ? |str|`SAND` or `TRUE`| 
