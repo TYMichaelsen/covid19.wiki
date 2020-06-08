@@ -53,16 +53,16 @@ Actual fields found:
 |DiseaseProgression| EpilprECMO| On Heart-Lung Machine (?)|BOOL|FALSE/TRUE| 
 |DiseaseProgression| EpilprHeart| ?|BOOL|FALSE/TRUE| 
 |DiseaseProgression| EpilprHeart_start| ?|BOOL|FALSE/TRUE| 
-|PatientMedicalHistory | Diabet |Is this history? |str|FALSE/FALSK/SAND/TRUE| 
-|PatientMedicalHistory | Neuro |Is this history? |str|FALSE/FALSK/SAND/TRUE| 
-|PatientMedicalHistory | Cancer |Is this history?|str|FALSE/FALSK/SAND/TRUE| 
-|PatientMedicalHistory | Adipos | Obesity |str | | 
-|PatientMedicalHistory | Nyre | Prexisting Kidney disease| | | 
-|PatientMedicalHistory | Haem_c | Prexisting Hematological disease| | | 
-|PatientMedicalHistory | Card_dis | Prexisting Cardiological disease| | | 
-|PatientMedicalHistory | Resp_dis | Prexisting Respiratory disease| | | 
-|PatientMedicalHistory | Immu_dis | Prexisting Immunological disease| | | 
-|PatientMedicalHistory | Other_risk | Prexisting other risk factors | | | 
+|PatientMedicalHistory | Diabet |Diabetes |str|FALSE/FALSK/SAND/TRUE| 
+|PatientMedicalHistory | Neuro |Neurological Deficiency |str|FALSE/FALSK/SAND/TRUE| 
+|PatientMedicalHistory | Cancer |Cancer|str|FALSE/FALSK/SAND/TRUE| 
+|PatientMedicalHistory | Adipos | Obesity |str |FALSE/FALSK/SAND/TRUE| 
+|PatientMedicalHistory | Nyre | Prexisting Kidney disease|str |FALSE/FALSK/SAND/TRUE| 
+|PatientMedicalHistory | Haem_c | Prexisting Hematological disease|str |FALSE/FALSK/SAND/TRUE| 
+|PatientMedicalHistory | Card_dis | Prexisting Cardiological disease|str |FALSE/FALSK/SAND/TRUE| 
+|PatientMedicalHistory | Resp_dis | Prexisting Respiratory disease|str |FALSE/FALSK/SAND/TRUE| 
+|PatientMedicalHistory | Immu_dis | Prexisting Immunological disease|str |FALSE/FALSK/SAND/TRUE| 
+|PatientMedicalHistory | Other_risk | Prexisting other risk factors |str |FALSE/FALSK/SAND/TRUE| 
 | | CodR_DateOfDeath | ? |Date| `2020-04-08` | 
 | | CodR_Death60Days | ? |str|`SAND` or `TRUE`| 
 | | CPR_Death60Days  | ? |str|`SAND` or `TRUE`| 
