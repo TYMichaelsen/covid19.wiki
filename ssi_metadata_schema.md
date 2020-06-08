@@ -67,8 +67,8 @@ Actual fields found:
 | | CodR_Death60Days | ? |str|`SAND` or `TRUE`| 
 | | CPR_Death60Days  | ? |str|`SAND` or `TRUE`| 
 |DiseaseProgression| CPR_DateOfDeath | Date of Death in CPR system | Date| | 
-|PatientResidence| Parishcode | | | | 
-|PatientResidence| ParishName | |str.|Østervold,Kbhvn| 
+|PatientResidence| Parishcode | |int|7206| 
+|PatientResidence| ParishName | |str|Østervold,Kbhvn| 
 | ?| batchId Timestamp |? | | | 
 | DiseaseProgression| CodR_Death30Days |?|str|`SAND` or `TRUE`| 
 |DiseaseProgression | CPR_Death30Days  |?|str|`SAND` or `TRUE`| 
