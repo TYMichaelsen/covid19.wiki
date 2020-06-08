@@ -119,7 +119,7 @@ Actual fields found:
 | | lat | of what?| | | 
 | | n_count status | | | | 
 | | upload_date | | | | 
-| | lineage | | | | Current clade assignment based on pangolin |
-| | lineages_version  | | | | Version of the clade naming|
+| VirusSample| lineage | | | | Current clade assignment based on pangolin |
+| Strain| lineages_version  | | | | Version of the clade naming|
 
 **Examples above are taken from different rows to preserve anonymity**
