@@ -19,7 +19,7 @@ Actual fields found:
 |? | journal_seq |? |str | `CJ024` | Lab journal documenting library preparation|
 |? | library_conc |? |float | `36.34` | Library concentration |
 |? | sample_type | If it is all samples why do we need it? | str| `SAMPLE`| Used to exclude control samples |
-|? | sequenced |If it is always yes, why do we need it? |str|`Yes`| Used to keep track of what is sequenced|
+|Patient | sequenced |If it is always yes, why do we need it? |str|`Yes`| Used to keep track of what is sequenced|
 |? | qpcr_ct  | ?| str | `UDP0281`| Should not be barcode check @MA |
 |? | barcode  | maybe part of the previous one | | | Should be the barcode used for the library | 
 |SequencingMethod| primer | |str|`V3.1`| 
