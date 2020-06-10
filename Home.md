@@ -2,7 +2,7 @@
 
 ## Architecture
 
-
+![](DataFlowProcess.pdf)
 
 ## Data Representations
 
