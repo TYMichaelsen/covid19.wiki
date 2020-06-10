@@ -2,7 +2,7 @@
 
 ## Architecture
 
-![Data Flow Process Diagram](images/DataFlowProcess.pdf)
+![Data Flow Process Diagram](images/df.png)
 
 ## Data Representations
 
