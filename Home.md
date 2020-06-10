@@ -1,5 +1,9 @@
 ## Welcome to the covid19 wiki!
 
+## Architecture
+
+
+
 ## Data Representations
 
 ### Datawarehouse (Pentaho)
