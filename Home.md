@@ -2,7 +2,7 @@
 
 ## Architecture
 
-![](DataFlowProcess.pdf)
+![Data Flow Process Diagram](https://github.com/KasperSkytte/covid19.wiki.git/DataFlowProcess.pdf)
 
 ## Data Representations
 
