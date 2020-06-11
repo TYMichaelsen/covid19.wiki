@@ -77,7 +77,7 @@ Actual fields found:
 | DiseaseProgression| Death30Days_final |?|str|`SAND` or `TRUE`| 
 |Patient| CitizenshipCode  | | | | 
 |Patient| CitizenshipText  | | | | 
-|PatientResidence| MunicipalityCode | | | | 
+|PatientResidence| MunicipalityCode |Danish Municipality (Kommune) |int|157 | 
 |DiseaseProgression | EpiLPRFirstAdm | | | | 
 | DiseaseProgression| EpiLPRFirst_in  | | | | 
 |DiseaseProgression | EpiLPRFirst_out  | | | | 
