@@ -26,4 +26,8 @@
 * Municipality level statistics - [Social og Indenrigsministeriet](http://www.noegletal.dk/ntStart.html)
 * List of Ghettos [Transport og bolig ministeriet](https://www.trm.dk/media/4359/ghettolisten-2019-007.pdf)
 
+## Data Cleansing
+
+* List of error detection and cleansing operations is [here](data_cleansing)
+
 
