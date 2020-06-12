@@ -23,5 +23,6 @@
 * metadata.tsv file (from SSI) - [schema](ssi_metadata_schema)
 * global_metadata.tsv file (from nextstrain.org) - [global schema](nextstrain_schema)
 * COVID-19 Knowledge Graph Hub - [their wiki](https://github.com/Knowledge-Graph-Hub/kg-covid-19/wiki)
+* Municipality level statistics - [Social og Indenrigsministeriet](http://www.noegletal.dk/ntStart.html)
 
 
