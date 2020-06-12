@@ -24,5 +24,6 @@
 * global_metadata.tsv file (from nextstrain.org) - [global schema](nextstrain_schema)
 * COVID-19 Knowledge Graph Hub - [their wiki](https://github.com/Knowledge-Graph-Hub/kg-covid-19/wiki)
 * Municipality level statistics - [Social og Indenrigsministeriet](http://www.noegletal.dk/ntStart.html)
+* List of Ghettos [Transport og bolig ministeriet](https://www.trm.dk/media/4359/ghettolisten-2019-007.pdf)
 
 
