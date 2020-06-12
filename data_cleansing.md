@@ -4,6 +4,7 @@ The following checks are performed. In general, errors are fixed / replaced with
 * Boolean fields should be `TRUE`/`FALSE`, if Danish is used (`SAND`/`FALSK`) convert, otherwise replace with an empty string.
 * Sex field should be `M`/`F` otherwise replace with an empty string.
 * Date fields should contain a valid date
+* Dimension keys (e.g. municipality code) are looked up in the corresponding dimension table
 
 ## Record integrity checks
 
@@ -12,6 +13,6 @@ The following checks are performed. In general, errors are fixed / replaced with
 
 ## Common sense checks (warnings only, data is retained)
 
-* If COVID_Status is set, COVID_End should be set as well
-* Pregnant persons are expected to be Female and have an age of between 18 and 45
-* Age matches age group
+* If COVID_Status is set, COVID_End should be set as well - TBD
+* Pregnant persons are expected to be Female and have an age of between 18 and 45 - TBD
+* Age matches age group - TBD
