@@ -13,6 +13,6 @@ The following checks are performed. In general, errors are fixed / replaced with
 
 ## Common sense checks (warnings only, data is retained)
 
-* If COVID_Status is set, COVID_End should be set as well - TBD
-* Pregnant persons are expected to be Female and have an age of between 18 and 45 - TBD
-* Age matches age group - TBD
+* If COVID_Status is set, COVID_End should be set as well
+* Pregnant persons are expected to be Female and have an age of between 18 and 45
+* Age matches age group
