@@ -9,6 +9,7 @@
 ```
 us:LL-123 schema:datePosted '24/10/2020' .
 us:LL-123 schema:diseaseSpreadStatistics us:LL-123/d .
+us:LL-123/d a schema:Observation
 us:LL-123/d rdfs:label "numberOfDeaths" .
 us:LL-123/d schema:measuredValue 15 .
 
