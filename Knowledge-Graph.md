@@ -1,9 +1,13 @@
 ## Related
 
+### Relevant sources
 - [French paper](https://github.com/frmichel/sparql-micro-service/tree/master/services/opencovid19fr/dailyCases_sd)
-- [Italian paper](https://github.com/opendatasicilia/covid19-semantic-web) (OLAP)
+- [Italian paper](https://github.com/opendatasicilia/covid19-semantic-web) An OLAP perspective schema and graph for the Italian data - case statistics again
+
+### Not relevant
 - [covid-graph](https://covidgraph.org/#aims) is a neo4j backed project that integrates case statistics from the john hopkins repo with paper data and biomedical ontology data. But the case statistics are not connected to the genomics data. 
-To be checked:
+
+### To be checked:
 - https://twitter.com/MLuczak/status/1300325930842243075
 - https://twitter.com/K_G_Andersen/status/1276255158733660160
 - https://kgmag.artika.biz/?m=1#gsc.tab=0&gsc.q=coronavirus
