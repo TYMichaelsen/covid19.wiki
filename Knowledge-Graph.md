@@ -12,6 +12,8 @@
 - https://twitter.com/K_G_Andersen/status/1276255158733660160
 - https://kgmag.artika.biz/?m=1#gsc.tab=0&gsc.q=coronavirus
 - https://www.biorxiv.org/content/10.1101/2020.04.05.026336v2
+- https://devpost.com/software/covid-19-kg
+- https://blogs.tib.eu/wp/tib/2020/05/06/how-do-knowledge-graphs-contribute-to-understanding-covid-19-related-treatments/
 
 ## Schema
 *  From the [French paper](https://github.com/frmichel/sparql-micro-service/tree/master/services/opencovid19fr/dailyCases_sd): regional case statistics
