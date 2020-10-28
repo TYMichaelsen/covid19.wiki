@@ -1,7 +1,7 @@
 ## Related
 
 ### Relevant sources
-- [French paper](https://github.com/frmichel/sparql-micro-service/tree/master/services/opencovid19fr/dailyCases_sd)
+- [French paper](https://github.com/frmichel/sparql-micro-service/tree/master/services/opencovid19fr/dailyCases_sd) - uses schmea.org schema for case reports
 - [Italian paper](https://github.com/opendatasicilia/covid19-semantic-web) An OLAP perspective schema and graph for the Italian data - case statistics again
 
 ### Not relevant
