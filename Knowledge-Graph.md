@@ -1,5 +1,6 @@
 ## Schema
 *  From the [French paper](https://github.com/frmichel/sparql-micro-service/tree/master/services/opencovid19fr/dailyCases_sd): regional case statistics
+* TBD - something with genomics
 
 ## Conversion to RDF
 
